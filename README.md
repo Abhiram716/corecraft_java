@@ -54,12 +54,17 @@ Contributions are welcome. Please keep them thoughtful, focused, and easy for ot
    - Update the relevant README when adding a new project, changing how a project runs, or introducing a new dependency.
    - Keep setup and run instructions simple and accurate.
 
-7. 🌱 Be respectful in reviews and discussions.
+7. 🧾 Use clear commit messages.
+   - Write short, meaningful commit messages that explain what changed.
+   - Start commit messages with a helpful prefix, such as `feat:`, `fix:`, `docs:`, `style:`, `refactor:`, `test:`, or `chore:`.
+   - Example: `docs: update contributing rules in README`.
+
+8. 🌱 Be respectful in reviews and discussions.
    - Give feedback kindly and clearly.
    - Assume good intent.
    - Ask questions when something is unclear instead of making harsh judgments.
 
-8. 🔐 Do not commit sensitive information.
+9. 🔐 Do not commit sensitive information.
    - Never commit passwords, API keys, private tokens, database credentials, or personal data.
    - Use example values when configuration is needed.
 
